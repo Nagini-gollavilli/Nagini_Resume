@@ -67,7 +67,7 @@ const softwareProjects = [
     eyebrow: 'WATSONX.AI · POC',
     description: 'Summarization and question-and-answer workflows built with Granite large language models and prompt-engineered pipelines.',
     tags: ['Granite LLMs', 'Prompt engineering', 'WatsonX.ai'],
-    image: '/images/realistic-ai-insight.jpg',
+    image: '/images/screen-ai-insight.jpg',
   },
   {
     number: '02',
@@ -75,7 +75,7 @@ const softwareProjects = [
     eyebrow: 'IBM WATSON ASSISTANT · POC',
     description: 'A chatbot prototype configured with intents, entities, slot filling, contextual flows and Python custom actions.',
     tags: ['Watson Assistant', 'Python', 'Conversation flows'],
-    image: '/images/realistic-support-chatbot.jpg',
+    image: '/images/screen-support-chatbot.jpg',
   },
   {
     number: '03',
@@ -83,7 +83,7 @@ const softwareProjects = [
     eyebrow: 'WATSON ORCHESTRATE · DEMO',
     description: 'Ticketing, routing and task-automation demonstrations exploring how workflow orchestration can support business processes.',
     tags: ['Watson Orchestrate', 'Workflow automation'],
-    image: '/images/realistic-workflow-demo.jpg',
+    image: '/images/screen-workflow-demo.jpg',
   },
   {
     number: '04',
@@ -91,7 +91,7 @@ const softwareProjects = [
     eyebrow: 'PROTOTYPES & UTILITIES',
     description: 'AI-assisted full-stack prototypes, Python automation utilities and multi-agent workflow test harnesses built using Replit, Lovable and 12st.dev.',
     tags: ['Python', 'Full-stack prototypes', 'Workflow testing'],
-    image: '/images/realistic-ai-prototypes.jpg',
+    image: '/images/screen-ai-prototypes.jpg',
   },
   {
     number: '05',
@@ -99,7 +99,7 @@ const softwareProjects = [
     eyebrow: 'PROJECT EXPERIENCE',
     description: 'A portal designed to help patients book appointments with doctors. Technologies and project links were not provided.',
     tags: ['Appointment booking', 'Healthcare portal'],
-    image: '/images/realistic-appointment-portal.jpg',
+    image: '/images/screen-appointment-portal-v2.jpg',
   },
 ];
 
@@ -341,8 +341,7 @@ function App() {
               <article key={project.number} className="project-card card-surface group relative flex min-h-[420px] flex-col justify-between overflow-hidden rounded-sm p-5 md:p-6">
                 <div className="absolute right-6 top-5 z-10 display-font text-5xl leading-none text-primary/35">{project.number}</div>
                 <div className="relative mb-5 overflow-hidden rounded-sm">
-                  <img src={project.image} alt={`AI-generated photo representing ${project.title}`} fetchPriority="high" className="h-40 w-full object-cover md:h-48" />
-                  <span className="absolute bottom-2 right-2 rounded-full bg-white/90 px-2.5 py-1 mono text-[8px] uppercase tracking-wider text-slate-700">AI-generated image</span>
+                  <img src={project.image} alt={`Software interface displayed for ${project.title}`} fetchPriority="high" className="h-40 w-full object-cover md:h-48" />
                 </div>
                 <div className="relative">
                   <div className="mono text-[9px] tracking-[.15em] text-accent">{project.eyebrow}</div>
@@ -365,8 +364,7 @@ function App() {
               <span className="rounded-full border border-foreground/15 px-3 py-1.5 text-[10px] text-muted-foreground">Course projects are not client work</span>
             </div>
             <div className="relative mb-6 overflow-hidden rounded-sm">
-              <img src="/images/realistic-marketing-campaigns.jpg" alt="AI-generated photo representing digital marketing work" fetchPriority="high" className="h-44 w-full object-cover md:h-56" />
-              <span className="absolute bottom-3 right-3 rounded-full bg-white/90 px-3 py-1.5 mono text-[8px] uppercase tracking-wider text-slate-700">AI-generated image</span>
+              <img src="/images/screen-marketing-campaigns-v2.jpg" alt="Digital marketing analytics interface displayed on laptop and phone screens" fetchPriority="high" className="h-44 w-full object-cover md:h-56" />
             </div>
             <div className="divide-y divide-foreground/15">
               {marketingProjects.map((project, index) => (
