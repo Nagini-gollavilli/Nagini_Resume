@@ -247,7 +247,7 @@ function App() {
                 <a href="#projects" className="group inline-flex min-h-12 items-center gap-3 rounded-full bg-primary px-6 text-sm font-medium text-primary-foreground transition-transform hover:-translate-y-0.5" data-testid="link-view-projects">
                   Explore selected work <ArrowDown size={15} className="transition-transform group-hover:translate-y-0.5" />
                 </a>
-                <a href="/resume.pdf" download className="inline-flex min-h-12 items-center gap-2 rounded-full border border-foreground/20 px-5 text-sm font-medium transition-colors hover:bg-secondary" data-testid="link-download-resume">
+                <a href={`${import.meta.env.BASE_URL}resume.pdf`} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center gap-2 rounded-full border border-foreground/20 px-5 text-sm font-medium transition-colors hover:bg-secondary" data-testid="link-download-resume">
                   Resume <ArrowUpRight size={14} />
                 </a>
               </div>
