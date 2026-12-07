@@ -248,7 +248,7 @@ function App() {
               </div>
               <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-[12px]">
                 <a href={githubUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground" data-testid="link-github"><Github size={15} /> GitHub <ArrowUpRight size={12} /></a>
-                <a href="#contact" className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground" aria-label="LinkedIn profile placeholder; add profile URL"><span className="flex h-[15px] w-[15px] items-center justify-center rounded-sm border border-current text-[9px] font-bold">in</span> LinkedIn <span className="mono text-[9px] uppercase tracking-wider">URL to add</span></a>
+                <a href="https://www.linkedin.com/in/gollavilli-nagini-072372389/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground" aria-label="Visit Nagini Gollavilli on LinkedIn"><span className="flex h-[15px] w-[15px] items-center justify-center rounded-sm border border-current text-[9px] font-bold">in</span> LinkedIn <ArrowUpRight size={12} /></a>
                 <span className="hidden h-4 w-px bg-border sm:block" />
                 <span className="inline-flex items-center gap-2 text-muted-foreground"><MapPin size={14} /> Greater Toronto Area</span>
               </div>
@@ -414,7 +414,7 @@ function App() {
               <p className="mono mt-7 flex items-center gap-2 text-[10px] uppercase tracking-[.13em] text-muted-foreground"><MapPin size={13} /> Mississauga, Ontario, Canada</p>
               <div className="mt-8 flex flex-wrap gap-x-5 gap-y-3 text-xs">
                 <a href={githubUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-accent"><Github size={14} /> GitHub <ArrowUpRight size={12} /></a>
-                <a href="#contact" aria-label="LinkedIn profile URL placeholder; edit this link when available" className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground"><span className="flex h-4 w-4 items-center justify-center rounded-sm border border-current text-[9px] font-bold">in</span> LinkedIn URL to add</a>
+                <a href="https://www.linkedin.com/in/gollavilli-nagini-072372389/" target="_blank" rel="noreferrer" aria-label="Visit Nagini Gollavilli on LinkedIn" className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground"><span className="flex h-4 w-4 items-center justify-center rounded-sm border border-current text-[9px] font-bold">in</span> LinkedIn <ArrowUpRight size={12} /></a>
               </div>
             </div>
             <form onSubmit={submitContact} className="card-surface rounded-sm p-5 md:p-8">
