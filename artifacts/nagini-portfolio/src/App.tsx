@@ -148,6 +148,7 @@ function App() {
   });
   const [menuOpen, setMenuOpen] = useState(false);
   const [formStatus, setFormStatus] = useState('');
+  const [gmailDraftUrl, setGmailDraftUrl] = useState('');
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark);
@@ -172,9 +173,17 @@ function App() {
     const subject = String(data.get('subject') ?? '').trim();
     const message = String(data.get('message') ?? '').trim();
     const body = `From: ${name} (${sender})\n\n${message}`;
-    const mailto = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    setFormStatus('Your email app should open with a pre-addressed draft. Nothing is sent from this website.');
-    window.location.href = mailto;
+    const composeUrl = new URL('https://mail.google.com/mail/');
+    composeUrl.search = new URLSearchParams({
+      view: 'cm',
+      fs: '1',
+      to: email,
+      su: subject,
+      body,
+    }).toString();
+    setGmailDraftUrl(composeUrl.toString());
+    setFormStatus('Your message is ready in Gmail. Review it and press Send. If Gmail did not open, use the link below.');
+    window.open(composeUrl.toString(), '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -427,7 +436,7 @@ function App() {
             </div>
             <form onSubmit={submitContact} className="card-surface rounded-sm p-5 md:p-8">
               <div className="mb-6 flex items-start justify-between gap-4">
-                <div><h3 className="display-font text-2xl font-semibold">Send a note</h3><p className="mt-1 text-xs leading-5 text-muted-foreground">Validated here, then opened as an email draft on your device.</p></div>
+                <div><h3 className="display-font text-2xl font-semibold">Send a note</h3><p className="mt-1 text-xs leading-5 text-muted-foreground">Opens a Gmail draft for you to review and send.</p></div>
                 <Mail size={19} className="mt-1 text-accent" />
               </div>
               <div className="grid gap-4 sm:grid-cols-2">
@@ -437,10 +446,10 @@ function App() {
               <label className="mt-4 grid gap-2 text-xs font-medium">Subject<input className="form-field h-11 rounded-sm px-3 text-sm" name="subject" required maxLength={120} placeholder="What would you like to discuss?" data-testid="input-contact-subject" /></label>
               <label className="mt-4 grid gap-2 text-xs font-medium">Message<textarea className="form-field min-h-[130px] resize-y rounded-sm px-3 py-3 text-sm" name="message" required minLength={10} maxLength={3000} placeholder="A few words about the opportunity or idea…" data-testid="input-contact-message" /></label>
               <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
-                <button type="submit" className="inline-flex min-h-11 items-center gap-3 rounded-full bg-primary px-5 text-sm font-medium text-primary-foreground transition-transform hover:-translate-y-0.5" data-testid="button-contact-submit">Open email draft <ArrowRight size={15} /></button>
-                <span className="text-[10px] text-muted-foreground">No server submission</span>
+                <button type="submit" className="inline-flex min-h-11 items-center gap-3 rounded-full bg-primary px-5 text-sm font-medium text-primary-foreground transition-transform hover:-translate-y-0.5" data-testid="button-contact-submit">Open Gmail draft <ArrowRight size={15} /></button>
+                <span className="text-[10px] text-muted-foreground">Nothing is sent until you press Send in Gmail.</span>
               </div>
-              {formStatus && <p role="status" aria-live="polite" className="mt-4 rounded-sm border border-accent/30 bg-accent/5 px-3 py-3 text-xs leading-5 text-foreground" data-testid="status-contact">{formStatus}</p>}
+              {formStatus && <p role="status" aria-live="polite" className="mt-4 rounded-sm border border-accent/30 bg-accent/5 px-3 py-3 text-xs leading-5 text-foreground" data-testid="status-contact">{formStatus} {gmailDraftUrl && <a href={gmailDraftUrl} target="_blank" rel="noreferrer" className="ml-1 font-semibold underline underline-offset-2">Open Gmail draft</a>}</p>}
             </form>
           </div>
         </section>
