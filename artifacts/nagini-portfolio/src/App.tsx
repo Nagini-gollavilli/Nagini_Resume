@@ -67,7 +67,7 @@ const softwareProjects = [
     eyebrow: 'WATSONX.AI · POC',
     description: 'Summarization and question-and-answer workflows built with Granite large language models and prompt-engineered pipelines.',
     tags: ['Granite LLMs', 'Prompt engineering', 'WatsonX.ai'],
-    image: '/images/ai-insight.jpg',
+    image: '/images/realistic-ai-insight.jpg',
   },
   {
     number: '02',
@@ -75,7 +75,7 @@ const softwareProjects = [
     eyebrow: 'IBM WATSON ASSISTANT · POC',
     description: 'A chatbot prototype configured with intents, entities, slot filling, contextual flows and Python custom actions.',
     tags: ['Watson Assistant', 'Python', 'Conversation flows'],
-    image: '/images/support-chatbot.jpg',
+    image: '/images/realistic-support-chatbot.jpg',
   },
   {
     number: '03',
@@ -83,7 +83,7 @@ const softwareProjects = [
     eyebrow: 'WATSON ORCHESTRATE · DEMO',
     description: 'Ticketing, routing and task-automation demonstrations exploring how workflow orchestration can support business processes.',
     tags: ['Watson Orchestrate', 'Workflow automation'],
-    image: '/images/workflow-demo.jpg',
+    image: '/images/realistic-workflow-demo.jpg',
   },
   {
     number: '04',
@@ -91,7 +91,7 @@ const softwareProjects = [
     eyebrow: 'PROTOTYPES & UTILITIES',
     description: 'AI-assisted full-stack prototypes, Python automation utilities and multi-agent workflow test harnesses built using Replit, Lovable and 12st.dev.',
     tags: ['Python', 'Full-stack prototypes', 'Workflow testing'],
-    image: '/images/ai-prototypes.jpg',
+    image: '/images/realistic-ai-prototypes.jpg',
   },
   {
     number: '05',
@@ -99,7 +99,7 @@ const softwareProjects = [
     eyebrow: 'PROJECT EXPERIENCE',
     description: 'A portal designed to help patients book appointments with doctors. Technologies and project links were not provided.',
     tags: ['Appointment booking', 'Healthcare portal'],
-    image: '/images/appointment-portal.jpg',
+    image: '/images/realistic-appointment-portal.jpg',
   },
 ];
 
@@ -262,7 +262,7 @@ function App() {
               <div className="hero-orbit" />
               <div className="absolute inset-[18%] rounded-full border border-accent/25" />
               <div className="relative h-[66%] w-[66%] overflow-hidden rounded-full border border-accent/25 bg-secondary shadow-xl">
-                <img src="/images/profile-portrait.jpg" alt="Portrait of Nagini Gollavilli" fetchPriority="high" className="h-full w-full object-cover object-center" />
+                <img src="/images/nagini-profile.jpg" alt="Portrait of Nagini Gollavilli" fetchPriority="high" className="h-full w-full object-cover object-center" />
               </div>
               <span className="mono absolute right-[1%] top-[20%] rounded-full border border-border bg-background px-3 py-2 text-[9px] uppercase tracking-widest">Backend</span>
               <span className="mono absolute bottom-[19%] left-[-1%] rounded-full border border-border bg-background px-3 py-2 text-[9px] uppercase tracking-widest">AI + automation</span>
@@ -341,8 +341,8 @@ function App() {
               <article key={project.number} className="project-card card-surface group relative flex min-h-[420px] flex-col justify-between overflow-hidden rounded-sm p-5 md:p-6">
                 <div className="absolute right-6 top-5 z-10 display-font text-5xl leading-none text-primary/35">{project.number}</div>
                 <div className="relative mb-5 overflow-hidden rounded-sm">
-                  <img src={project.image} alt={`AI-generated illustration for ${project.title}`} fetchPriority="high" className="h-40 w-full object-cover md:h-48" />
-                  <span className="absolute bottom-2 right-2 rounded-full bg-white/90 px-2.5 py-1 mono text-[8px] uppercase tracking-wider text-slate-700">AI-generated illustration</span>
+                  <img src={project.image} alt={`AI-generated photo representing ${project.title}`} fetchPriority="high" className="h-40 w-full object-cover md:h-48" />
+                  <span className="absolute bottom-2 right-2 rounded-full bg-white/90 px-2.5 py-1 mono text-[8px] uppercase tracking-wider text-slate-700">AI-generated image</span>
                 </div>
                 <div className="relative">
                   <div className="mono text-[9px] tracking-[.15em] text-accent">{project.eyebrow}</div>
@@ -365,8 +365,8 @@ function App() {
               <span className="rounded-full border border-foreground/15 px-3 py-1.5 text-[10px] text-muted-foreground">Course projects are not client work</span>
             </div>
             <div className="relative mb-6 overflow-hidden rounded-sm">
-              <img src="/images/marketing-campaigns.jpg" alt="AI-generated digital marketing campaign illustration" fetchPriority="high" className="h-44 w-full object-cover md:h-56" />
-              <span className="absolute bottom-3 right-3 rounded-full bg-white/90 px-3 py-1.5 mono text-[8px] uppercase tracking-wider text-slate-700">AI-generated illustration</span>
+              <img src="/images/realistic-marketing-campaigns.jpg" alt="AI-generated photo representing digital marketing work" fetchPriority="high" className="h-44 w-full object-cover md:h-56" />
+              <span className="absolute bottom-3 right-3 rounded-full bg-white/90 px-3 py-1.5 mono text-[8px] uppercase tracking-wider text-slate-700">AI-generated image</span>
             </div>
             <div className="divide-y divide-foreground/15">
               {marketingProjects.map((project, index) => (
