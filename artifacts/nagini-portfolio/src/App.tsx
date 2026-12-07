@@ -21,6 +21,7 @@ const navItems = [
   ['About', '#about'],
   ['Experience', '#experience'],
   ['Projects', '#projects'],
+  ['Digital marketing', '#marketing'],
   ['Skills', '#skills'],
   ['Education', '#education'],
   ['Contact', '#contact'],
@@ -87,6 +88,13 @@ const softwareProjects = [
     eyebrow: 'PROTOTYPES & UTILITIES',
     description: 'AI-assisted full-stack prototypes, Python automation utilities and multi-agent workflow test harnesses built using Replit, Lovable and 12st.dev.',
     tags: ['Python', 'Full-stack prototypes', 'Workflow testing'],
+  },
+  {
+    number: '05',
+    title: 'Doctor & Patient Appointment Portal',
+    eyebrow: 'PROJECT EXPERIENCE',
+    description: 'A portal designed to help patients book appointments with doctors. Technologies and project links were not provided.',
+    tags: ['Appointment booking', 'Healthcare portal'],
   },
 ];
 
@@ -252,7 +260,7 @@ function App() {
                 <div className="absolute inset-[9%] rounded-full border border-foreground/10" />
                 <div className="absolute inset-[20%] rounded-full border border-foreground/10" />
                 <span className="display-font text-[clamp(6rem,17vw,11rem)] font-medium leading-none text-accent">N<span className="text-foreground">.</span></span>
-                <span className="mono absolute bottom-[16%] text-[9px] uppercase tracking-[.23em] text-muted-foreground">Build · connect · learn</span>
+                <span className="mono absolute bottom-[16%] text-[9px] uppercase tracking-[.23em] text-muted-foreground">Profile photo placeholder</span>
               </div>
               <span className="mono absolute right-[1%] top-[20%] rounded-full border border-border bg-background px-3 py-2 text-[9px] uppercase tracking-widest">Backend</span>
               <span className="mono absolute bottom-[19%] left-[-1%] rounded-full border border-border bg-background px-3 py-2 text-[9px] uppercase tracking-widest">AI + automation</span>
@@ -337,12 +345,15 @@ function App() {
                 </div>
                 <div className="relative mt-8 flex flex-wrap items-end justify-between gap-4">
                   <div className="flex flex-wrap gap-1.5">{project.tags.map((tag) => <span key={tag} className="rounded-full bg-secondary px-2.5 py-1 text-[10px] text-muted-foreground">{tag}</span>)}</div>
-                  <span className="mono text-[9px] uppercase tracking-wider text-muted-foreground">Project link to add</span>
+                  <div className="flex gap-3 mono text-[9px] uppercase tracking-wider text-muted-foreground">
+                    <span>GitHub URL to add</span>
+                    <span>Live demo URL to add</span>
+                  </div>
                 </div>
               </article>
             ))}
           </div>
-          <div className="mt-20">
+          <div id="marketing" className="mt-20 scroll-mt-24">
             <div className="mb-6 flex flex-wrap items-end justify-between gap-4 border-b border-foreground/15 pb-5">
               <div><div className="mono text-[10px] uppercase tracking-[.18em] text-accent">Digital marketing · student work</div><h3 className="display-font mt-3 text-3xl font-semibold">Campaigns & course projects</h3></div>
               <span className="rounded-full border border-foreground/15 px-3 py-1.5 text-[10px] text-muted-foreground">Course projects are not client work</span>
@@ -387,7 +398,7 @@ function App() {
               <div className="mono text-[10px] uppercase tracking-[.16em] text-accent">Completed certifications</div>
               <div className="mt-5 grid gap-0 sm:grid-cols-2">
                 <div className="flex items-start gap-3 border-b border-foreground/15 py-5 sm:pr-6"><span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent"><Check size={12} /></span><div><h3 className="text-sm font-semibold">Complete Python Course</h3><p className="mt-1 text-xs text-muted-foreground">Udemy</p></div></div>
-                <div className="flex items-start gap-3 border-b border-foreground/15 py-5 sm:pl-6"><span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent"><Check size={12} /></span><div><h3 className="text-sm font-semibold">Digital Marketing Course Completion</h3><p className="mt-1 text-xs text-muted-foreground">GrowAI EdTech</p><p className="mt-2 text-xs leading-5 text-muted-foreground">Training areas listed: WordPress, Canva, Meta, Semrush, Google Analytics, Google Ads, Meta Ads and Shopify.</p></div></div>
+                <div className="flex items-start gap-3 border-b border-foreground/15 py-5 sm:pl-6"><span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent"><Check size={12} /></span><div><h3 className="text-sm font-semibold">Digital Marketing Course Completion</h3><p className="mt-1 text-xs text-muted-foreground">GrowAI EdTech · 3 December 2026</p><p className="mt-2 text-xs leading-5 text-muted-foreground">Training areas listed: WordPress, Canva, Meta, Semrush, Google Analytics, Google Ads, Meta Ads and Shopify.</p></div></div>
               </div>
             </div>
           </div>
