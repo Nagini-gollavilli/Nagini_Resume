@@ -244,7 +244,7 @@ function App() {
             <div className="relative z-10 max-w-[700px]">
               <div className="reveal mono mb-8 flex items-center gap-3 text-[11px] uppercase tracking-[.17em] text-muted-foreground">
                 <span className="relative flex h-2 w-2"><span className="absolute inline-flex h-full w-full rounded-full bg-accent opacity-40" /><span className="relative h-2 w-2 rounded-full bg-accent" /></span>
-                Mississauga, Ontario · Open to what’s next
+                Greater Toronto Area · Open to what’s next
               </div>
               <h1 className="display-font reveal reveal-delay text-[clamp(3.5rem,9.2vw,7.7rem)] font-semibold leading-[.92]">
                 Software<br />with a <span className="italic text-accent">wider</span><br />view.
@@ -263,8 +263,6 @@ function App() {
               <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-[12px]">
                 <a href={githubUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground" data-testid="link-github"><Github size={15} /> GitHub <ArrowUpRight size={12} /></a>
                 <a href="https://www.linkedin.com/in/gollavilli-nagini-072372389/" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground" aria-label="Visit Nagini Gollavilli on LinkedIn"><span className="flex h-[15px] w-[15px] items-center justify-center rounded-sm border border-current text-[9px] font-bold">in</span> LinkedIn <ArrowUpRight size={12} /></a>
-                <span className="hidden h-4 w-px bg-border sm:block" />
-                <span className="inline-flex items-center gap-2 text-muted-foreground"><MapPin size={14} /> Greater Toronto Area</span>
               </div>
             </div>
             <div className="relative mx-auto flex aspect-square w-full max-w-[410px] items-center justify-center lg:ml-auto lg:mr-8">
@@ -428,7 +426,7 @@ function App() {
               <h2 className="display-font mt-6 max-w-[540px] text-[clamp(3.4rem,8vw,6rem)] font-medium leading-[.9]">Let’s make<br />a <span className="italic text-accent">connection.</span></h2>
               <p className="mt-6 max-w-[390px] text-sm leading-6 text-muted-foreground">For opportunities and conversations across backend software, AI-enabled workflows and marketing technology.</p>
               <a href={`mailto:${email}`} className="mt-8 inline-flex items-center gap-3 text-sm font-medium hover:text-accent" data-testid="link-email"><Mail size={17} />{email}<ArrowUpRight size={13} /></a>
-              <p className="mono mt-7 flex items-center gap-2 text-[10px] uppercase tracking-[.13em] text-muted-foreground"><MapPin size={13} /> Mississauga, Ontario, Canada</p>
+              <p className="mono mt-7 flex items-center gap-2 text-[10px] uppercase tracking-[.13em] text-muted-foreground"><MapPin size={13} /> Greater Toronto Area, Canada</p>
               <div className="mt-8 flex flex-wrap gap-x-5 gap-y-3 text-xs">
                 <a href={githubUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-accent"><Github size={14} /> GitHub <ArrowUpRight size={12} /></a>
                 <a href="https://www.linkedin.com/in/gollavilli-nagini-072372389/" target="_blank" rel="noreferrer" aria-label="Visit Nagini Gollavilli on LinkedIn" className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground"><span className="flex h-4 w-4 items-center justify-center rounded-sm border border-current text-[9px] font-bold">in</span> LinkedIn <ArrowUpRight size={12} /></a>
