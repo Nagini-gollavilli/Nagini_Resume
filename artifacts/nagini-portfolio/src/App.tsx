@@ -67,6 +67,7 @@ const softwareProjects = [
     eyebrow: 'WATSONX.AI · POC',
     description: 'Summarization and question-and-answer workflows built with Granite large language models and prompt-engineered pipelines.',
     tags: ['Granite LLMs', 'Prompt engineering', 'WatsonX.ai'],
+    image: '/images/ai-insight.jpg',
   },
   {
     number: '02',
@@ -74,6 +75,7 @@ const softwareProjects = [
     eyebrow: 'IBM WATSON ASSISTANT · POC',
     description: 'A chatbot prototype configured with intents, entities, slot filling, contextual flows and Python custom actions.',
     tags: ['Watson Assistant', 'Python', 'Conversation flows'],
+    image: '/images/support-chatbot.jpg',
   },
   {
     number: '03',
@@ -81,6 +83,7 @@ const softwareProjects = [
     eyebrow: 'WATSON ORCHESTRATE · DEMO',
     description: 'Ticketing, routing and task-automation demonstrations exploring how workflow orchestration can support business processes.',
     tags: ['Watson Orchestrate', 'Workflow automation'],
+    image: '/images/workflow-demo.jpg',
   },
   {
     number: '04',
@@ -88,6 +91,7 @@ const softwareProjects = [
     eyebrow: 'PROTOTYPES & UTILITIES',
     description: 'AI-assisted full-stack prototypes, Python automation utilities and multi-agent workflow test harnesses built using Replit, Lovable and 12st.dev.',
     tags: ['Python', 'Full-stack prototypes', 'Workflow testing'],
+    image: '/images/ai-prototypes.jpg',
   },
   {
     number: '05',
@@ -95,6 +99,7 @@ const softwareProjects = [
     eyebrow: 'PROJECT EXPERIENCE',
     description: 'A portal designed to help patients book appointments with doctors. Technologies and project links were not provided.',
     tags: ['Appointment booking', 'Healthcare portal'],
+    image: '/images/appointment-portal.jpg',
   },
 ];
 
@@ -256,11 +261,8 @@ function App() {
             <div className="relative mx-auto flex aspect-square w-full max-w-[410px] items-center justify-center lg:ml-auto lg:mr-8">
               <div className="hero-orbit" />
               <div className="absolute inset-[18%] rounded-full border border-accent/25" />
-              <div className="relative flex h-[66%] w-[66%] items-center justify-center rounded-full border border-foreground/10 bg-secondary/50">
-                <div className="absolute inset-[9%] rounded-full border border-foreground/10" />
-                <div className="absolute inset-[20%] rounded-full border border-foreground/10" />
-                <span className="display-font text-[clamp(6rem,17vw,11rem)] font-medium leading-none text-accent">N<span className="text-foreground">.</span></span>
-                <span className="mono absolute bottom-[16%] text-[9px] uppercase tracking-[.23em] text-muted-foreground">Profile photo placeholder</span>
+              <div className="relative h-[66%] w-[66%] overflow-hidden rounded-full border border-accent/25 bg-secondary shadow-xl">
+                <img src="/images/profile-portrait.jpg" alt="Portrait of Nagini Gollavilli" fetchPriority="high" className="h-full w-full object-cover object-center" />
               </div>
               <span className="mono absolute right-[1%] top-[20%] rounded-full border border-border bg-background px-3 py-2 text-[9px] uppercase tracking-widest">Backend</span>
               <span className="mono absolute bottom-[19%] left-[-1%] rounded-full border border-border bg-background px-3 py-2 text-[9px] uppercase tracking-widest">AI + automation</span>
@@ -336,8 +338,12 @@ function App() {
           </div>
           <div className="grid gap-3 md:grid-cols-2">
             {softwareProjects.map((project) => (
-              <article key={project.number} className="project-card card-surface group relative flex min-h-[285px] flex-col justify-between overflow-hidden rounded-sm p-6 md:p-8">
-                <div className="absolute right-6 top-5 display-font text-5xl leading-none text-foreground/[.045]">{project.number}</div>
+              <article key={project.number} className="project-card card-surface group relative flex min-h-[420px] flex-col justify-between overflow-hidden rounded-sm p-5 md:p-6">
+                <div className="absolute right-6 top-5 z-10 display-font text-5xl leading-none text-primary/35">{project.number}</div>
+                <div className="relative mb-5 overflow-hidden rounded-sm">
+                  <img src={project.image} alt={`AI-generated illustration for ${project.title}`} fetchPriority="high" className="h-40 w-full object-cover md:h-48" />
+                  <span className="absolute bottom-2 right-2 rounded-full bg-white/90 px-2.5 py-1 mono text-[8px] uppercase tracking-wider text-slate-700">AI-generated illustration</span>
+                </div>
                 <div className="relative">
                   <div className="mono text-[9px] tracking-[.15em] text-accent">{project.eyebrow}</div>
                   <h3 className="display-font mt-6 max-w-[390px] text-3xl font-semibold leading-[1.04]">{project.title}</h3>
@@ -357,6 +363,10 @@ function App() {
             <div className="mb-6 flex flex-wrap items-end justify-between gap-4 border-b border-foreground/15 pb-5">
               <div><div className="mono text-[10px] uppercase tracking-[.18em] text-accent">Digital marketing · student work</div><h3 className="display-font mt-3 text-3xl font-semibold">Campaigns & course projects</h3></div>
               <span className="rounded-full border border-foreground/15 px-3 py-1.5 text-[10px] text-muted-foreground">Course projects are not client work</span>
+            </div>
+            <div className="relative mb-6 overflow-hidden rounded-sm">
+              <img src="/images/marketing-campaigns.jpg" alt="AI-generated digital marketing campaign illustration" fetchPriority="high" className="h-44 w-full object-cover md:h-56" />
+              <span className="absolute bottom-3 right-3 rounded-full bg-white/90 px-3 py-1.5 mono text-[8px] uppercase tracking-wider text-slate-700">AI-generated illustration</span>
             </div>
             <div className="divide-y divide-foreground/15">
               {marketingProjects.map((project, index) => (
